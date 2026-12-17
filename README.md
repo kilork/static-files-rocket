@@ -15,11 +15,11 @@ Rocket responder integration for embedding and serving [`static-files`](https://
 ```toml
 [dependencies]
 rocket = "0.5"
-static-files = "0.3.1"
+static-files = "0.3.2"
 static-files-rocket = "0.5"
 
 [build-dependencies]
-static-files = "0.3.1"
+static-files = "0.3.2"
 ```
 
 Legacy compatibility build:
