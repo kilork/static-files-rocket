@@ -15,11 +15,11 @@
 ```toml
 [dependencies]
 rocket = "0.5"
-static-files = "0.3.4"
+static-files = "0.3.5"
 static-files-rocket = "0.5"
 
 [build-dependencies]
-static-files = "0.3.4"
+static-files = "0.3.5"
 ```
 
 Legacy compatibility build:
