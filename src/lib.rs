@@ -1,4 +1,4 @@
-//! [`rocket`] responder for [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) embedded resources.
+//! [`rocket`] responder for [`static-files`](https://docs.rs/static-files/0.3.4/static_files/) embedded resources.
 //!
 //! Store [`ResourceFiles`] in [`rocket::State`] and return a clone from a GET route:
 //!

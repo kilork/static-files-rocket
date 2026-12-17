@@ -1,6 +1,6 @@
 # static-files-rocket
 
-[Rocket](https://docs.rs/rocket/0.5/rocket/) responder integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
+[Rocket](https://crates.io/crates/rocket) responder integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
 
 ## Features
 
@@ -15,11 +15,11 @@
 ```toml
 [dependencies]
 rocket = "0.5"
-static-files = "0.3.3"
+static-files = "0.3.4"
 static-files-rocket = "0.5"
 
 [build-dependencies]
-static-files = "0.3.3"
+static-files = "0.3.4"
 ```
 
 Legacy compatibility build:
@@ -96,7 +96,7 @@ Because Rocket dispatches methods before invoking a responder, mount matching ro
 
 ## Version compatibility
 
-- Crate version tracks the [`rocket`](https://docs.rs/rocket/0.5/rocket/) line (`0.5.x` for [`rocket`](https://docs.rs/rocket/0.5/rocket/) `0.5.x`).
+- Crate version tracks the [`rocket`](https://crates.io/crates/rocket) line (`0.5.x` for [`rocket`](https://crates.io/crates/rocket) `0.5.x`).
 - Default feature: `static-files-03`; optional legacy feature: `static-files-02`.
 - Incompatible `static-files` API lines are additive features; changing defaults or removing a line is a breaking version change.
 
