@@ -69,7 +69,7 @@ fn rocket() -> _ {
 
 ## Runnable example
 
-A complete project is available in [`examples/demo`](https://github.com/kilork/static-files-rocket/tree/main/examples/demo):
+A complete project is available in [`examples/demo`](https://github.com/static-files-rs/static-files-rocket/tree/main/examples/demo):
 
 ```bash
 cd examples/demo
