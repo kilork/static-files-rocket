@@ -1,11 +1,11 @@
 # static-files-rocket
 
-Rocket responder integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
+[Rocket](https://docs.rs/rocket/0.5/rocket/) responder integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
 
 ## Features
 
 - Compile-time embedded assets through `static-files` and `build.rs`.
-- `ResourceFiles` implements Rocket's `Responder`, including for shared references.
+- `ResourceFiles` implements Rocket's [`Responder`](https://docs.rs/rocket/0.5/rocket/response/trait.Responder.html), including for shared references.
 - ETag handling with `If-None-Match` (`304`) and `If-Match` (`412`).
 - `GET`/`HEAD`, `index.html`, and SPA fallback support.
 - Explicit `static-files` 0.2/0.3 compatibility features.
@@ -15,11 +15,11 @@ Rocket responder integration for embedding and serving [`static-files`](https://
 ```toml
 [dependencies]
 rocket = "0.5"
-static-files = "0.3.2"
+static-files = "0.3.3"
 static-files-rocket = "0.5"
 
 [build-dependencies]
-static-files = "0.3.2"
+static-files = "0.3.3"
 ```
 
 Legacy compatibility build:
@@ -96,7 +96,7 @@ Because Rocket dispatches methods before invoking a responder, mount matching ro
 
 ## Version compatibility
 
-- Crate version tracks the `rocket` line (`0.5.x` for `rocket` `0.5.x`).
+- Crate version tracks the [`rocket`](https://docs.rs/rocket/0.5/rocket/) line (`0.5.x` for [`rocket`](https://docs.rs/rocket/0.5/rocket/) `0.5.x`).
 - Default feature: `static-files-03`; optional legacy feature: `static-files-02`.
 - Incompatible `static-files` API lines are additive features; changing defaults or removing a line is a breaking version change.
 

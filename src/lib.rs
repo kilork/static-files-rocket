@@ -1,6 +1,6 @@
-//! Rocket responder for `static-files` embedded resources.
+//! [`rocket`] responder for [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) embedded resources.
 //!
-//! Store [`ResourceFiles`] in Rocket state and return a clone from a GET route:
+//! Store [`ResourceFiles`] in [`rocket::State`] and return a clone from a GET route:
 //!
 //! ```rust, ignore
 //! #[rocket::get("/<path..>")]
@@ -13,7 +13,7 @@
 //!
 //! Incompatible `static-files` releases are supported through additive Cargo
 //! features (`static-files-02`, `static-files-03`, ...). The crate version
-//! tracks the supported `rocket` major/minor line.
+//! tracks the supported [`rocket`] major/minor line.
 
 mod compat;
 
@@ -31,7 +31,7 @@ pub use compat::{
     INDEX_HTML, METHOD_NOT_ALLOWED_BODY, NOT_FOUND_BODY,
 };
 
-/// Rocket responder serving embedded static resources.
+/// [`rocket`] responder serving embedded static resources.
 pub struct ResourceFiles<C = DefaultResourceFiles> {
     path: String,
     files: Arc<C>,
